@@ -1,0 +1,13 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature",
+      "properties": { "ADMIN": "India", "name": "India" },
+      "geometry": { "type": "Polygon", "coordinates": [[[68.17665,23.69197],[97.40256,23.69197],[97.40256,8.08831],[68.17665,8.08831],[68.17665,23.69197]]]}
+    },
+    { "type": "Feature",
+      "properties": { "ADMIN": "Japan", "name": "Japan" },
+      "geometry": { "type": "Polygon", "coordinates": [[[129.408,45.0],[145.81,45.0],[145.81,30.0],[129.408,30.0],[129.408,45.0]]]}
+    }
+  ]
+}
